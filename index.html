@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guía interactiva de filogenética con estilo BioInteractiva: Ubuntu, instalación, pipeline y comparación de árboles.">
+  <meta name="theme-color" content="#0f172a">
+  <title>BioInteractiva - Práctica de Filogenética</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <h1>Práctica de Filogenética</h1>
+      <p>
+        Guía interactiva para construir árboles filogenéticos ITS de hongos entomopatógenos
+        con Ubuntu/WSL, MAFFT, trimAl, IQ-TREE, RAxML-NG y BEAST.
+      </p>
+      <div class="hero__buttons">
+        <button id="goToModulesBtn">Explorar pantallas</button>
+        <button id="resetProgressBtn" class="ghost">Reiniciar progreso</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="progress">
+      <h2>Tu progreso</h2>
+      <div class="progress__stats">
+        <div class="card">
+          <h3>Completado</h3>
+          <p><span id="completedCount">0</span> / 6 pantallas</p>
+        </div>
+        <div class="card">
+          <h3>Puntaje total</h3>
+          <p><span id="scoreValue">0</span> puntos</p>
+        </div>
+      </div>
+      <div class="progress__bar-wrap">
+        <div id="progressBar" class="progress__bar"></div>
+      </div>
+    </section>
+
+    <section id="modules" class="modules">
+      <h2>Pantallas de aprendizaje</h2>
+      <div class="module-grid">
+        <article class="module-card">
+          <h3>1) Indicaciones de la práctica <span class="status" data-status="indicaciones"></span></h3>
+          <p>Objetivo, flujo de trabajo, productos esperados y chequeo conceptual inicial.</p>
+          <button class="openModuleBtn" data-module="indicaciones">Abrir pantalla</button>
+        </article>
+        <article class="module-card">
+          <h3>2) Ambiente Ubuntu / WSL <span class="status" data-status="ubuntu"></span></h3>
+          <p>Pantallas para instalar WSL, abrir Ubuntu, actualizar paquetes y crear ambiente phylo-its con Python 3.12.</p>
+          <button class="openModuleBtn" data-module="ubuntu">Abrir pantalla</button>
+        </article>
+        <article class="module-card">
+          <h3>3) Instalación de programas <span class="status" data-status="programas"></span></h3>
+          <p>Instalación por mamba/conda, script o herramienta individual: MAFFT, trimAl, IQ-TREE, RAxML-NG, BEAST 2 y FigTree.</p>
+          <button class="openModuleBtn" data-module="programas">Abrir pantalla</button>
+        </article>
+        <article class="module-card">
+          <h3>4) Pipeline filogenético <span class="status" data-status="pipeline"></span></h3>
+          <p>Secuencias, alíneamiento, trimming, IQ-TREE, RAxML-NG y BEAST paso a paso.</p>
+          <button class="openModuleBtn" data-module="pipeline">Abrir pantalla</button>
+        </article>
+        <article class="module-card">
+          <h3>5) Visualización y comparación <span class="status" data-status="visualizacion"></span></h3>
+          <p>FigTree, iTOL, soporte de nodos y tabla comparativa entre métodos.</p>
+          <button class="openModuleBtn" data-module="visualizacion">Abrir pantalla</button>
+        </article>
+        <article class="module-card">
+          <h3>6) Informe final <span class="status" data-status="informe"></span></h3>
+          <p>Plantilla de entrega, checklist de evidencias y preguntas de interpretación biológica.</p>
+          <button class="openModuleBtn" data-module="informe">Abrir pantalla</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="moduleContent" class="content hidden"></section>
+  </main>
+
+  <footer class="footer">
+    <p>BioInteractiva - Práctica local de filogenética</p>
+  </footer>
+
+  <script src="app-phylo.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,33 @@
+# Lista de accesiones GenBank - Práctica de Filogenética
+# 20 secuencias de hongos entomopatógenos (ITS)
+# Última columna: familia
+
+# Cordycipitaceae (interno)
+Beauveria_bassiana_ARSEF2544|PX964389|Cordycipitaceae
+Beauveria_brongniartii|218454093|Cordycipitaceae
+Isaria_fumosorosea_ARSEF3301|PZ342980|Cordycipitaceae
+Isaria_javanica|EU182397|Cordycipitaceae
+Lecanicillium_lecanii_CBS362|PZ274754|Cordycipitaceae
+Lecanicillium_musarium|EU754701|Cordycipitaceae
+Cordyceps_militaris_CBS409|PZ225071|Cordycipitaceae
+Simplicillium_lamellicola_CBS290|EU499273|Cordycipitaceae
+
+# Clavicipitaceae (interno)
+Metarhizium_anisopliae_ARSEF549|PZ016467|Clavicipitaceae
+Metarhizium_robertsii|DQ297403|Clavicipitaceae
+Metarhizium_brunneum|DQ297408|Clavicipitaceae
+Metarhizium_guizhouense|DQ297409|Clavicipitaceae
+
+# Ophiocordycipitaceae (interno)
+Ophiocordyceps_unilateralis|AB222678|Ophiocordycipitaceae
+Ophiocordyceps_sinensis|JN379862|Ophiocordycipitaceae
+Hirsutella_thompsonii_CBS789|EU882122|Ophiocordycipitaceae
+Hirsutella_formicaria|EU882118|Ophiocordycipitaceae
+Tolypocladium_inflatum_ARSEF4829|PZ163700|Ophiocordycipitaceae
+Tolypocladium_ovalobosporum|JN941498|Ophiocordycipitaceae
+
+# Tubeufiaceae (interno)
+Purpureocillium_lilacinum_CBS431|EU754700|Tubeufiaceae
+
+# Entomophthoraceae (OUTGROUP - entomopatógeno externo a Hypocreales)
+Entomophthora_muscae_Twyford|PQ481824|Entomophthoraceae
