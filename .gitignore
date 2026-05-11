@@ -6,3 +6,5 @@ bio_phylo_*.css
 resultados/
 *.log
 .vercel/
+.vercel
+app.js
