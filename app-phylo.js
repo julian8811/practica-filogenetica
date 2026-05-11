@@ -73,7 +73,7 @@ function renderModule(id) {
     ubuntu: renderUbuntu,
     programas: renderProgramas,
     pipeline: renderPipeline,
-    visualización: renderVisualizacion,
+    visualizacion: renderVisualizacion,
     informe: renderInforme
   };
   container.innerHTML = renderers[id]();
@@ -338,7 +338,7 @@ function renderPipeline() {
 
 function renderVisualizacion() {
   return `
-    ${renderHeader("visualización", "Visualización y comparación", "Abre los árboles, revisa el outgroup y compara soporte entre métodos.")}
+    ${renderHeader("visualizacion", "Visualización y comparación", "Abre los árboles, revisa el outgroup y compara soporte entre métodos.")}
     <section class="lesson">
       <div class="screen-shot"><div class="screen-shot__bar">Objetivo de esta pantalla</div><div class="screen-shot__body"><p class="terminal-line terminal-ok">Abrir el árbol en FigTree.</p><p class="terminal-line terminal-ok">Enraízar o verificar el outgroup Entomophthora.</p><p class="terminal-line terminal-ok">Mostrar valores de soporte en los nodos.</p><p class="terminal-line terminal-ok">Exportar una figura lista para el informe.</p></div></div>
       <div class="cli-tabs">
@@ -485,6 +485,5 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", () => renderModule(btn.dataset.module));
   });
 });
-
 
 
